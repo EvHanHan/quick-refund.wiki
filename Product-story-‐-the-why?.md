@@ -36,12 +36,15 @@ This is a small problem but it is itchy, it bothers me.
 
 When I talk to some colleagues about what they do, believe it or not, some colleagues just told me that they just don’t do it because they just won’t bother to do it for the amount of refund they get. And other colleagues told me that they forget several times and they find the process boring and annoying too. 
 
-
 It does seem like a problem. 
-- had lunch with an intern. Ask him to solve it. He gives me something that works 80% in one afternoon. I first tested. It was cool. 
+
+**Feb 22, 2026**
+
+I had lunch with an intern. Ask him to solve it. He gives me something that works 80% in one afternoon. I first tested. It was cool. 
 
 
 **Feb 23, 2026**
+
 I started to take over and start to develop more stuff. https://github.com/EvHanHan/quick-refund/releases
 Had David look at the code. He told me it was not really secure to store the password like this so we decided to move the login process directly to the providers page. 
 over the weekend, he implemented the reimbursement of Navigo and also Free mobile  
