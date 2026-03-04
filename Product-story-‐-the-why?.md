@@ -1,4 +1,4 @@
-Quick Navan refund - How we solve small but itchy problems 
+# Quick Navan refund - How we solve small but itchy problems 
 
 I have had this problem for a long time. But I didn't really get to the bottom of it. 
 
@@ -41,7 +41,7 @@ It does seem like a problem.
 - had lunch with an intern. Ask him to solve it. He gives me something that works 80% in one afternoon. I first tested. It was cool. 
 
 
-Feb 23, 2026
+**Feb 23, 2026**
 I started to take over and start to develop more stuff. https://github.com/EvHanHan/quick-refund/releases
 Had David look at the code. He told me it was not really secure to store the password like this so we decided to move the login process directly to the providers page. 
 over the weekend, he implemented the reimbursement of Navigo and also Free mobile  
