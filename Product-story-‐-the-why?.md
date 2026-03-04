@@ -1,4 +1,4 @@
-# Quick Navan refund - How we solve small but itchy problems 
+# Quick Navan refund - How I want to solve small but itchy problems 
 
 I have had this problem for a long time. But I didn't really get to the bottom of it. 
 
@@ -37,6 +37,8 @@ This is a small problem but it is itchy, it bothers me.
 When I talk to some colleagues about what they do, believe it or not, some colleagues just told me that they just don’t do it because they just won’t bother to do it for the amount of refund they get. And other colleagues told me that they forget several times and they find the process boring and annoying too. 
 
 It does seem like a problem. 
+
+# Let's try to solve it 
 
 **Feb 22, 2026**
 
