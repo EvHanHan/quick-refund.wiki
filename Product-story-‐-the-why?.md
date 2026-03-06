@@ -61,5 +61,5 @@ The next step it's put my product hat on and really start to grow the users and 
 Today I acquired 2 to 3 users. I think it's very important to onboard users at the beginning manually. It's not enough just sending them a link and expecting they can install it themselves.  the moment that you already know there's a value is that they see their invoice get downloaded and submitted into Navan. I feel I have to go through this process with the user at least at the beginning. This reminds me of what Slack does: what is the critical number in different teams to reach the fire. Maybe right now it's time to reach out to different teams to have one or two people in different teams to try it out and then they can share with close colleagues. 
 
 
-Next step: Talk about it for every person I meet in  the company and make sure they install the extension.
+
 
