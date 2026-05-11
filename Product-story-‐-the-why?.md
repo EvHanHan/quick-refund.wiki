@@ -44,29 +44,14 @@ It does seem like a problem.
 
 I had lunch with an intern Julien. Ask him to solve it. One afternoon, he showed me the first version that has my provider Orange working. Within the next two or three days, I quickly grab two or three colleagues to test and to implement their providers. We have a photo of julian with srijan our first user literally. 
 
-**Feb 23, 2026**
 
-I started to take over and start to develop more stuff. https://github.com/EvHanHan/quick-refund/releases
-Had David (an developer) look at the code. He told me it was not really secure to store the password like this so we decided to move the login process directly to the providers page. 
-Over the weekend, he implemented the reimbursement of Navigo and also Free mobile.   
-I got another idea about adding a shareable link directly in the product so that users can easily share with our colleagues. 
-I learned about how to create a Git repo push command version in it, and also how to create releases where I can track the download. 
-I also did some work on the UI. We simplified a lot of the UI and I even ask Codex to generate the icons. I had a feeling that literally everything can be done by a prompt. 
+**When people ask you again, it means they really want it**
+Bump into a colleague, which I didn’t really know that much before in a staircase. Quickly ask him about how he does the reimbursement. Showed him a video quickly. The same day, I did not send him the link and the end of the day when he saw me he asked me again you should send me the link. That’s the moment I know he’s really wanted it. 
+This reminds me my mum's negotiation tactic. 
 
-**Feb 27, 2026**
-Today I acquired 2 to 3 users. I realize that it's very important to onboard users at the beginning manually. It's not enough just sending them a link and expecting they can install it themselves. Because they won't do it. And it's very clear when you onboard the user youself by just sitting next to them. You directly see and experience all the problems during the onboarding process yourself.
 
-I quickly realize that from the user's perspective, the moment to get a value is when they see their invoices get downloaded and submitted into Navan. It's important that it has to be their own invoices. 
-
-Those 2 or 3 users give me some feedback to work on, so I went back to work on the product.
-
-**Feb 27, 2026**
-
-1. Key major milestone when the intern Julien made the first version with Orange working. Within the next two or three days, I quickly grab two or three colleagues to test and to implement their providers. We have a photo of julian with srijan our first user literally.
- 
-2. Bump into a colleague, which I didn’t really know that much before in a staircase. Quickly ask him about how he does the reimbursement. Showed him a video quickly. The same day, I did not send him the link and the end of the day when he saw me he asked me again you should send me the link. That’s the moment I know he’s really interested. 
-
-3. Jean-Guillaume has been really supportive to the project. He give me advice to put into the Google Chrome store for distribution. I thought it was a good idea so I went to do that. It was my first time publish something in the corn store. It took a while maybe two weeks and I paid for €5. But it seems to be worth it. For two reasons, first it handles auto update for all the users. Second, easy to track usage. 
+**Google Chrome store**
+A colleague JG has been really supportive to the project. He gives me advice to put into the Google Chrome store for distribution. I thought it was a good idea so I went to do that. It was my first time publish something in the corn store. It took a while maybe two weeks and I paid for €5. But it seems to be worth it. For users, they just need one click to install the extension. Plus, it handles auto update for all the users. For me, it made it super easy to track usage. Before I had to use this link to track the usage of each release. 
 
 4. IT engineer Samy has this idea of putting it as part of the company app that we can distribute to the whole employees. He shared the extension to his team and it’s also got reviewed by risk manager. 
 
@@ -86,6 +71,24 @@ Build the product - talk to users - repeat.
 Would ship until 100 people like it. 
 
 - AI generated logo is not that’s good. I would learn about logo design. 
+
+
+**Feb 23, 2026**
+
+I started to take over and start to develop more stuff. https://github.com/EvHanHan/quick-refund/releases
+Had David (an developer) look at the code. He told me it was not really secure to store the password like this so we decided to move the login process directly to the providers page. 
+Over the weekend, he implemented the reimbursement of Navigo and also Free mobile.   
+I got another idea about adding a shareable link directly in the product so that users can easily share with our colleagues. 
+I learned about how to create a Git repo push command version in it, and also how to create releases where I can track the download. 
+I also did some work on the UI. We simplified a lot of the UI and I even ask Codex to generate the icons. I had a feeling that literally everything can be done by a prompt. 
+
+
+**Feb 27, 2026**
+Today I acquired 2 to 3 users. I realize that it's very important to onboard users at the beginning manually. It's not enough just sending them a link and expecting they can install it themselves. Because they won't do it. And it's very clear when you onboard the user youself by just sitting next to them. You directly see and experience all the problems during the onboarding process yourself.
+
+I quickly realize that from the user's perspective, the moment to get a value is when they see their invoices get downloaded and submitted into Navan. It's important that it has to be their own invoices. 
+
+Those 2 or 3 users give me some feedback to work on, so I went back to work on the product.
 
 
 
