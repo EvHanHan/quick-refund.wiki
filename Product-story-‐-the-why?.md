@@ -1,4 +1,4 @@
-![alt](url)# Quick Navan refund - How I want to solve small but itchy problems 
+## Start - How I want to solve small but itchy problems 
 
 I have had this problem for a long time. But I didn't really get to the bottom of it. 
 
@@ -42,24 +42,26 @@ It does seem like a problem.
 
 **Feb 22, 2026**
 
-I had lunch with an intern. Ask him to solve it. He gives me something that works 80% in one afternoon. I first tested. It was cool. 
+I had lunch with an intern. Ask him to solve it. He gives me something that works 80% in one afternoon. Of course, vibe coded. I first tested. It was cool. Unfortunately his internship finishes just the next day, so I started to take over.
 
 
 **Feb 23, 2026**
 
 I started to take over and start to develop more stuff. https://github.com/EvHanHan/quick-refund/releases
-Had David look at the code. He told me it was not really secure to store the password like this so we decided to move the login process directly to the providers page. 
-over the weekend, he implemented the reimbursement of Navigo and also Free mobile  
+Had David (an developer) look at the code. He told me it was not really secure to store the password like this so we decided to move the login process directly to the providers page. 
+Over the weekend, he implemented the reimbursement of Navigo and also Free mobile.   
 I got another idea about adding a shareable link directly in the product so that users can easily share with our colleagues. 
 I learned about how to create a Git repo push command version in it, and also how to create releases where I can track the download. 
-I also did some work on the UI. We simplified a lot of the UI and I even ask Codex to generate the icons.  I had a feeling that literally everything can be done by a prompt. 
+I also did some work on the UI. We simplified a lot of the UI and I even ask Codex to generate the icons. I had a feeling that literally everything can be done by a prompt. 
 
+**Feb 27, 2026**
+Today I acquired 2 to 3 users. I realize that it's very important to onboard users at the beginning manually. It's not enough just sending them a link and expecting they can install it themselves. Because they won't do it. And it's very clear when you onboard the user youself by just sitting next to them. You directly see and experience all the problems during the onboarding process yourself.
 
-The next step it's put my product hat on and really start to grow the users and to do marketing work on that.The first goal is to have all the dataiku French employees use the extension. 
+I quickly realize that from the user's perspective, the moment to get a value is when they see their invoices get downloaded and submitted into Navan. It's important that it has to be their own invoices. 
 
+Those 2 or 3 users give me some feedback to work on, so I went back to work on the product.
 
-Today I acquired 2 to 3 users. I think it's very important to onboard users at the beginning manually. It's not enough just sending them a link and expecting they can install it themselves.  the moment that you already know there's a value is that they see their invoice get downloaded and submitted into Navan. I feel I have to go through this process with the user at least at the beginning. This reminds me of what Slack does: what is the critical number in different teams to reach the fire. Maybe right now it's time to reach out to different teams to have one or two people in different teams to try it out and then they can share with close colleagues. 
-
+**Feb 27, 2026**
 
 
 
