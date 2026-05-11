@@ -1,4 +1,4 @@
-## Start - How I want to solve small but itchy problems 
+## Start - How I want to solve small but itchy problem
 
 I have had this problem for a long time. But I didn't really get to the bottom of it. 
 
