@@ -38,12 +38,11 @@ When I talk to some colleagues about what they do, believe it or not, some colle
 
 It does seem like a problem. 
 
-# Let's try to solve it 
+# Let's try to solve it
 
-**Feb 22, 2026**
+**First version**
 
-I had lunch with an intern. Ask him to solve it. He gives me something that works 80% in one afternoon. Of course, vibe coded. I first tested. It was cool. Unfortunately his internship finishes just the next day, so I started to take over.
-
+I had lunch with an intern Julien. Ask him to solve it. One afternoon, he showed me the first version that has my provider Orange working. Within the next two or three days, I quickly grab two or three colleagues to test and to implement their providers. We have a photo of julian with srijan our first user literally. 
 
 **Feb 23, 2026**
 
@@ -62,6 +61,31 @@ I quickly realize that from the user's perspective, the moment to get a value is
 Those 2 or 3 users give me some feedback to work on, so I went back to work on the product.
 
 **Feb 27, 2026**
+
+1. Key major milestone when the intern Julien made the first version with Orange working. Within the next two or three days, I quickly grab two or three colleagues to test and to implement their providers. We have a photo of julian with srijan our first user literally.
+ 
+2. Bump into a colleague, which I didn’t really know that much before in a staircase. Quickly ask him about how he does the reimbursement. Showed him a video quickly. The same day, I did not send him the link and the end of the day when he saw me he asked me again you should send me the link. That’s the moment I know he’s really interested. 
+
+3. Jean-Guillaume has been really supportive to the project. He give me advice to put into the Google Chrome store for distribution. I thought it was a good idea so I went to do that. It was my first time publish something in the corn store. It took a while maybe two weeks and I paid for €5. But it seems to be worth it. For two reasons, first it handles auto update for all the users. Second, easy to track usage. 
+
+4. IT engineer Samy has this idea of putting it as part of the company app that we can distribute to the whole employees. He shared the extension to his team and it’s also got reviewed by risk manager. 
+
+
+5. Monthly reminder feature. To be honest, not sure how useful is it. I want to do more. 
+
+6. Automatically download and upload the PDF. To be truly one click. 
+
+- Navan changes the process and it breaks some part of the flow. Then we need to adopt. 
+
+- Got inspired by the onboarding experience of Clicky and filmed a video in the swimming pool. Still thinking about if I should ship it or not. But I think I will. 
+
+- showed it to Thibaut and he gave me the idea of getting buy me a coffee. Why not? 
+
+- Current process, every once awhile, I would share the product to 4-5 colleagues on slack and ask them to try it out. 
+Build the product - talk to users - repeat. 
+Would ship until 100 people like it. 
+
+- AI generated logo is not that’s good. I would learn about logo design. 
 
 
 
